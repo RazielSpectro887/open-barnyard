@@ -4,9 +4,8 @@ Native PC recompilation of **Nickelodeon Barnyard** (PS2, SLUS-21277, USA).
 
 This project uses [PS2Recomp](https://github.com/ran-j/PS2Recomp) to statically recompile the PS2 ELF into C++ and run it with the PS2Recomp runtime.
 
-## What is provided
-- Recompiled code and build setup.
-- **Not included:** game files (ISO/ELF/IRX). You must own the original game.
+## Important
+**No game files are included or distributed.** This repository provides only the recompiler/installer. You must own the original game and provide the game files yourself.
 
 ## Requirements
 - Windows 10/11
