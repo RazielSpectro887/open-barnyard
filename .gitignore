@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+build_game/
+ghidra_proj/
+output/
+
+# Game files (do not commit)
+*.elf
+*.iso
+*.irx
+*.img
+*.dat
+*.cnf
+
+# Ghidra exports (optional)
+config.toml
+functions.csv
+
+# Misc
+*.log
