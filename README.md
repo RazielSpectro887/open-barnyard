@@ -13,6 +13,16 @@ This project uses [PS2Recomp](https://github.com/ran-j/PS2Recomp) to statically 
 - CMake 3.20+
 - PS2Recomp 0.4 (included as source in `PS2Recomp/`)
 
+## Regenerating the function map
+Extract `SLUS_212.77` from your own copy of the game, then run:
+
+```
+set GHIDRA_HOME=C:\path\to\ghidra
+run_ghidra.bat "C:\path\to\your\SLUS_212.77"
+```
+
+This writes `config.toml` and `functions.csv` to the project root.
+
 ## Build
 ```
 cmake -S . -B build_game -G "Visual Studio 17 2022" -A x64
