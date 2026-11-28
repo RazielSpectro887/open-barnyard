@@ -11,6 +11,13 @@ output/
 *.img
 *.dat
 *.cnf
+ELF/
+
+# Ghidra project files (regenerated locally)
+Barnyard.gpr
+Barnyard.rep/
+*.gpr
+*.rep/
 
 # Ghidra exports (optional)
 config.toml
